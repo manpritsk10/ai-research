@@ -3,7 +3,7 @@ name: research
 description: "Design user studies, screen participants, write interview and survey instruments, run usability analysis, code notes and synthesise evidence for decisions."
 ---
 
-# Kalsify · Research
+# Mindful · Research
 
 Use the first argument as a workflow name or infer it from the brief. For help, list the workflows and one example. If several apply, use them in dependency order and carry forward only confirmed facts. Deliver the requested artefact first. Stay within scope. If evidence is missing, label the assumption and show which decision it affects.
 
